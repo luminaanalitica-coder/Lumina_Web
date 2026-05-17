@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Analítica | Automatización de WhatsApp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', -apple-system, sans-serif; }
+        .fade-in { animation: fadeIn 0.6s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white">
+
+    <!-- Navbar limpio -->
+    <nav class="bg-black/30 backdrop-blur-sm fixed w-full z-10 border-b border-blue-500/20">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">
+                <span class="text-blue-400">💡</span> Lumina
+            </div>
+            <a href="#demo" class="bg-blue-600 hover:bg-blue-700 px-6 py-2 rounded-lg font-medium transition">
+                Ver Demo
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Potente pero limpio -->
+    <header class="pt-40 pb-32 px-6 text-center fade-in">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                Vende más sin contratar a nadie
+            </h1>
+            <p class="text-xl text-blue-200 mb-8 max-w-2xl mx-auto">
+                Un bot de WhatsApp que atiende, registra y convierte clientes 24/7. Sin intervención manual.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/59899123456?text=Hola%20Lumina%20quiero%20una%20demo" 
+                   class="bg-green-500 hover:bg-green-600 text-white text-lg px-8 py-4 rounded-lg font-bold transition shadow-lg">
+                    Probar Ahora en WhatsApp
+                </a>
+                <a href="#como" class="bg-blue-600/30 hover:bg-blue-600/50 border border-blue-400 text-white px-8 py-4 rounded-lg font-bold transition">
+                    ¿Cómo funciona?
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección: Problema → Solución -->
+    <section id="como" class="py-24 px-6 bg-black/40">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16">El Problema Real</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-20">
+                <!-- Problema -->
+                <div class="bg-red-900/20 border border-red-500/30 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold text-red-300 mb-4">❌ Sin Bot</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li>• Cliente escribe a WhatsApp → Nadie responde en 2 horas</li>
+                        <li>• Pierdes la venta por lentitud</li>
+                        <li>• Datos de clientes en papel o Excel</li>
+                        <li>• Tu equipo saturado respondiendo mensajes</li>
+                        <li>• Errores en registros manuales</li>
+                    </ul>
+                </div>
+                
+                <!-- Solución -->
+                <div class="bg-green-900/20 border border-green-500/30 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold text-green-300 mb-4">✅ Con Lumina Bot</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li>• Respuesta al instante (menos de 1 segundo)</li>
+                        <li>• El cliente se siente atendido</li>
+                        <li>• Datos automáticos en Google Sheets</li>
+                        <li>• Tu equipo solo maneja casos complejos</li>
+                        <li>• 0% errores de registro</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Video/Imagen -->
+    <section id="demo" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12">Mira Cómo Funciona</h2>
+            
+            <div class="bg-black/60 border border-blue-500/30 rounded-2xl overflow-hidden aspect-video flex items-center justify-center">
+                <!-- Aquí va tu video demo o GIF -->
+                <div class="text-center">
+                    <span class="text-6xl mb-4 block">📱</span>
+                    <p class="text-xl text-gray-400">Demo: Cliente escribe → Bot responde → Datos guardados</p>
+                    <p class="text-sm text-gray-500 mt-4">[Video demo de 30 segundos aquí]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Caso de Éxito -->
+    <section class="py-24 px-6 bg-black/40">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Caso Real: Yerba Mate Canarias</h2>
+            
+            <div class="bg-blue-900/20 border border-blue-500/30 p-8 rounded-xl">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-300 mb-4">El Desafío</h3>
+                        <p class="text-gray-300 mb-4">
+                            Promoción masiva con miles de clientes. Necesitaban registrar participantes rápidamente sin errores.
+                        </p>
+                        <p class="text-gray-400 text-sm">
+                            "Si hacemos esto manual, perdemos dinero en tiempo de staff"
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-green-300 mb-4">La Solución</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li>✅ Bot pregunta nombre y código de lote</li>
+                            <li>✅ Valida automáticamente</li>
+                            <li>✅ Registra en Google Sheets al instante</li>
+                            <li>✅ Cliente recibe confirmación</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-8 border-t border-blue-500/20">
+                    <h4 class="text-lg font-bold text-yellow-300 mb-4">📊 Resultados</h4>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-green-400">10,000+</p>
+                            <p class="text-sm text-gray-400">Registros procesados</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-green-400">0%</p>
+                            <p class="text-sm text-gray-400">Errores manuales</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-green-400">24/7</p>
+                            <p class="text-sm text-gray-400">Sin intervención</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">¿Listo para automatizar tu negocio?</h2>
+            <p class="text-xl text-blue-200 mb-10">
+                Hablemos hoy. Sin compromiso. Solo datos y resultados.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/59899123456" 
+                   class="bg-green-500 hover:bg-green-600 text-white text-lg px-10 py-4 rounded-lg font-bold transition shadow-lg">
+                    Contactar por WhatsApp
+                </a>
+                <a href="mailto:hola@lumina.com" 
+                   class="bg-blue-600/30 hover:bg-blue-600/50 border border-blue-400 text-white px-10 py-4 rounded-lg font-bold transition">
+                    Enviar Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black/80 border-t border-blue-500/20 py-12 px-6 text-center text-gray-500">
+        <p>© 2026 Lumina Analítica. Conectando ideas, potenciando resultados.</p>
+    </footer>
+
+</body>
+</html>
